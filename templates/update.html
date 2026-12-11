@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+</head>
+<body>
+    <h1>Update Student</h1>
+    <form method="post">
+        {% csrf_token %}
+        
+    <label for="first_name">Add new First Name</label><br><br>
+    <input name='first_name' type="text" placeholder='Enter first name: ' value={{student.first_name}} required><br><br>
+
+    <label for="last_name">Add new Last Name</label><br><br>
+    <input name='last_name' type="text" placeholder'Enter last name: ' value={{student.last_name}} required><br><br>
+
+    <label for="age">Add new age</label><br><br>
+    <input name='age' type="numeric" placeholder='Enter age: '  value={{student.age_name}} required><br><br>
+
+    <label for="phone">Add new phone</label><br><br>
+    <input name='phone' type="text" placeholder'Enter phone number: '  value={{student.phone}} required><br><br>
+
+    <button type='submit'>Submit Student</button>
+
+    </form>
+</body>
+</html>

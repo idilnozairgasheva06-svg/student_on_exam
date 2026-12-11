@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create</title>
+</head>
+<body>
+    <h1>Add Student</h1>
+    <form method="post">
+    {% csrf_token %}
+    <label for="first_name">Add First Name</label><br><br>
+    <input name='first_name' type="text" placeholder='Enter first name: ' required><br><br>
+
+    <label for="last_name">Add Last Name</label><br><br>
+    <input name='last_name' type="text" placeholder='Enter last name: ' required><br><br>
+
+    <label for="age">Add Age</label><br><br>
+    <input name='age' type="numeric" placeholder='Enter age: ' required><br><br>
+
+    <label for="phone">Add Phone </label><br><br>
+    <input name='phone' type="text" placeholder='Enter phone number: ' required><br><br>
+
+    <button type='submit'>Submit Student</button>
+
+    </form>
+
+</body>
+</html>
